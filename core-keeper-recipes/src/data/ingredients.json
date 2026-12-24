@@ -1,0 +1,703 @@
+[
+  {
+    "id": "heart_berry",
+    "name": "Heart Berry",
+    "nameTh": "ฮาร์ตเบอร์รี",
+    "source": "ปลูกในดิน / ทุ่งดิน (Dirt Biome)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🍓",
+    "buffs": [
+      {
+        "type": "max_health",
+        "label": "Max Health",
+        "labelTh": "เลือดสูงสุด",
+        "value": 34,
+        "unit": "",
+        "durationSec": 300
+      },
+      {
+        "type": "health_regen",
+        "label": "Health Regen",
+        "labelTh": "ฟื้นฟูเลือด/วิ",
+        "value": 1.8,
+        "unit": "/s",
+        "durationSec": 60
+      }
+    ]
+  },
+  {
+    "id": "golden_heart_berry",
+    "name": "Golden Heart Berry",
+    "nameTh": "ฮาร์ตเบอร์รีทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "OTHER",
+    "icon": "✨🍓",
+    "buffs": [
+      {
+        "type": "max_health",
+        "label": "Max Health",
+        "labelTh": "เลือดสูงสุด",
+        "value": 52,
+        "unit": "",
+        "durationSec": 300
+      },
+      {
+        "type": "health_regen",
+        "label": "Health Regen",
+        "labelTh": "ฟื้นฟูเลือด/วิ",
+        "value": 3.0,
+        "unit": "/s",
+        "durationSec": 60
+      }
+    ]
+  },
+  {
+    "id": "bomb_pepper",
+    "name": "Bomb Pepper",
+    "nameTh": "พริกระเบิด",
+    "source": "ปลูกในดิน / ทุ่งดิน (Dirt Biome)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🌶️",
+    "buffs": [
+      {
+        "type": "move_speed",
+        "label": "Movement Speed",
+        "labelTh": "ความเร็วเคลื่อนที่",
+        "value": 17.5,
+        "unit": "%",
+        "durationSec": 60
+      }
+    ]
+  },
+  {
+    "id": "golden_bomb_pepper",
+    "name": "Golden Bomb Pepper",
+    "nameTh": "พริกระเบิดทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "OTHER",
+    "icon": "✨🌶️",
+    "buffs": [
+      {
+        "type": "move_speed",
+        "label": "Movement Speed",
+        "labelTh": "ความเร็วเคลื่อนที่",
+        "value": 26,
+        "unit": "%",
+        "durationSec": 60
+      }
+    ]
+  },
+  {
+    "id": "glow_tulip",
+    "name": "Glow Tulip",
+    "nameTh": "ทิวลิปเรืองแสง",
+    "source": "ปลูกในดิน / ทุ่งดิน (Dirt Biome)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🌷",
+    "buffs": [
+      {
+        "type": "glow",
+        "label": "Glow",
+        "labelTh": "แสงสว่างรอบตัว",
+        "value": 5,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "carrock",
+    "name": "Carrock",
+    "nameTh": "แคร์ร็อก",
+    "source": "ปลูกในหิน / ถ้ำหิน (Stone Biome)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🥕",
+    "buffs": [
+      {
+        "type": "armor",
+        "label": "Armor",
+        "labelTh": "เกราะป้องกัน",
+        "value": 22,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "golden_carrock",
+    "name": "Golden Carrock",
+    "nameTh": "แคร์ร็อกทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "OTHER",
+    "icon": "✨🥕",
+    "buffs": [
+      {
+        "type": "armor",
+        "label": "Armor",
+        "labelTh": "เกราะป้องกัน",
+        "value": 34,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "puffungi",
+    "name": "Puffungi",
+    "nameTh": "เห็ดพัฟฟันไจ",
+    "source": "ปลูกในดิน / ทุ่งดินเหนียว (Clay Caves)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🍄",
+    "buffs": [
+      {
+        "type": "immune_poison",
+        "label": "Immune to Poison",
+        "labelTh": "ป้องกันสถานะพิษ",
+        "value": 100,
+        "unit": "%",
+        "durationSec": 180
+      },
+      {
+        "type": "armor",
+        "label": "Armor",
+        "labelTh": "เกราะป้องกัน",
+        "value": 12,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "pewpaya",
+    "name": "Pewpaya",
+    "nameTh": "พิวพายา",
+    "source": "ปลูกในป่าอาซีโอส (Azeos' Wilderness)",
+    "isGoldenOrLegendary": false,
+    "category": "ATK",
+    "icon": "🍈",
+    "buffs": [
+      {
+        "type": "range_damage",
+        "label": "Range Damage",
+        "labelTh": "ดาเมจระยะไกล",
+        "value": 18,
+        "unit": "%",
+        "durationSec": 300
+      },
+      {
+        "type": "crit_chance",
+        "label": "Critical Hit Chance",
+        "labelTh": "โอกาสคริติคอล",
+        "value": 6,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "golden_pewpaya",
+    "name": "Golden Pewpaya",
+    "nameTh": "พิวพายาทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "ATK",
+    "icon": "✨🍈",
+    "buffs": [
+      {
+        "type": "range_damage",
+        "label": "Range Damage",
+        "labelTh": "ดาเมจระยะไกล",
+        "value": 28,
+        "unit": "%",
+        "durationSec": 300
+      },
+      {
+        "type": "crit_chance",
+        "label": "Critical Hit Chance",
+        "labelTh": "โอกาสคริติคอล",
+        "value": 10,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "pinegrapple",
+    "name": "Pinegrapple",
+    "nameTh": "ไพน์แกรปเปิล",
+    "source": "ปลูกในป่าอาซีโอส (Azeos' Wilderness)",
+    "isGoldenOrLegendary": false,
+    "category": "ATK",
+    "icon": "🍍",
+    "buffs": [
+      {
+        "type": "melee_damage",
+        "label": "Melee Damage",
+        "labelTh": "ดาเมจโจมตีประชิด",
+        "value": 20,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "golden_pinegrapple",
+    "name": "Golden Pinegrapple",
+    "nameTh": "ไพน์แกรปเปิลทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "ATK",
+    "icon": "✨🍍",
+    "buffs": [
+      {
+        "type": "melee_damage",
+        "label": "Melee Damage",
+        "labelTh": "ดาเมจโจมตีประชิด",
+        "value": 30,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "grumpkin",
+    "name": "Grumpkin",
+    "nameTh": "กรัมป์คิน",
+    "source": "ปลูกในทะเลทราย (Desert of Beginnings)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🎃",
+    "buffs": [
+      {
+        "type": "mining_damage",
+        "label": "Mining Damage",
+        "labelTh": "พลังขุดแร่",
+        "value": 45,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "golden_grumpkin",
+    "name": "Golden Grumpkin",
+    "nameTh": "กรัมป์คินทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "OTHER",
+    "icon": "✨🎃",
+    "buffs": [
+      {
+        "type": "mining_damage",
+        "label": "Mining Damage",
+        "labelTh": "พลังขุดแร่",
+        "value": 68,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "sunrice",
+    "name": "Sunrice",
+    "nameTh": "ข้าวซันไรซ์",
+    "source": "ปลูกในพื้นที่แสง (Shimmering Frontier)",
+    "isGoldenOrLegendary": false,
+    "category": "MAG",
+    "icon": "🌾",
+    "buffs": [
+      {
+        "type": "magic_damage",
+        "label": "Magic Damage",
+        "labelTh": "ดาเมจเวทมนตร์",
+        "value": 22,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "golden_sunrice",
+    "name": "Golden Sunrice",
+    "nameTh": "ข้าวซันไรซ์ทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "MAG",
+    "icon": "✨🌾",
+    "buffs": [
+      {
+        "type": "magic_damage",
+        "label": "Magic Damage",
+        "labelTh": "ดาเมจเวทมนตร์",
+        "value": 34,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "lunacorn",
+    "name": "Lunacorn",
+    "nameTh": "ข้าวโพดลูนาคอร์น",
+    "source": "ปลูกในพื้นที่แสง (Shimmering Frontier)",
+    "isGoldenOrLegendary": false,
+    "category": "MAG",
+    "icon": "🌽",
+    "buffs": [
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "labelTh": "เกราะเวท (Magic Barrier)",
+        "value": 36,
+        "unit": "",
+        "durationSec": 300
+      },
+      {
+        "type": "magic_damage",
+        "label": "Magic Damage",
+        "labelTh": "ดาเมจเวทมนตร์",
+        "value": 12,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "golden_lunacorn",
+    "name": "Golden Lunacorn",
+    "nameTh": "ลูนาคอร์นทองคำ",
+    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "isGoldenOrLegendary": true,
+    "category": "MAG",
+    "icon": "✨🌽",
+    "buffs": [
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "labelTh": "เกราะเวท (Magic Barrier)",
+        "value": 54,
+        "unit": "",
+        "durationSec": 300
+      },
+      {
+        "type": "magic_damage",
+        "label": "Magic Damage",
+        "labelTh": "ดาเมจเวทมนตร์",
+        "value": 18,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "larva_meat",
+    "name": "Larva Meat",
+    "nameTh": "เนื้อหนอนลาวา",
+    "source": "ดรอปจากหนอน Larva ใน Clay Caves",
+    "isGoldenOrLegendary": false,
+    "category": "ATK",
+    "icon": "🥩",
+    "buffs": [
+      {
+        "type": "melee_damage",
+        "label": "Melee Damage",
+        "labelTh": "ดาเมจโจมตีประชิด",
+        "value": 14,
+        "unit": "%",
+        "durationSec": 300
+      },
+      {
+        "type": "attack_speed",
+        "label": "Attack Speed",
+        "labelTh": "ความเร็วโจมตี",
+        "value": 8,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "shiny_larva_meat",
+    "name": "Shiny Larva Meat",
+    "nameTh": "เนื้อหนอนเรืองแสง",
+    "source": "ดรอปจาก Big Larva / กล่องใน Hive",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "💎🥩",
+    "buffs": [
+      {
+        "type": "perm_max_health",
+        "label": "Permanent Max Health",
+        "labelTh": "เลือดสูงสุดถาวร",
+        "value": 25,
+        "unit": "",
+        "isPermanent": true
+      }
+    ]
+  },
+  {
+    "id": "amber_larva",
+    "name": "Amber Larva",
+    "nameTh": "หนอนอำพันในตำนาน",
+    "source": "ขุดจากก้อนอำพันยักษ์ (Forgotten Ruins / Hive)",
+    "isGoldenOrLegendary": true,
+    "category": "OTHER",
+    "icon": "🌟🐛",
+    "buffs": [
+      {
+        "type": "perm_max_health",
+        "label": "Permanent Max Health",
+        "labelTh": "เลือดสูงสุดถาวร",
+        "value": 50,
+        "unit": "",
+        "isPermanent": true
+      }
+    ]
+  },
+  {
+    "id": "orange_cave_guppy",
+    "name": "Orange Cave Guppy",
+    "nameTh": "ปลาหางนกยูงถ้ำส้ม",
+    "source": "ตกปลาในแหล่งน้ำปกติ (Dirt / Clay)",
+    "isGoldenOrLegendary": false,
+    "category": "ATK",
+    "icon": "🐠",
+    "buffs": [
+      {
+        "type": "attack_speed",
+        "label": "Melee Attack Speed",
+        "labelTh": "ความเร็วโจมตีประชิด",
+        "value": 12,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "blue_cave_guppy",
+    "name": "Blue Cave Guppy",
+    "nameTh": "ปลาหางนกยูงถ้ำฟ้า",
+    "source": "ตกปลาในแหล่งน้ำปกติ (Dirt / Stone)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🐟",
+    "buffs": [
+      {
+        "type": "move_speed",
+        "label": "Movement Speed",
+        "labelTh": "ความเร็วเคลื่อนที่",
+        "value": 14,
+        "unit": "%",
+        "durationSec": 120
+      }
+    ]
+  },
+  {
+    "id": "rock_jaw",
+    "name": "Rock Jaw",
+    "nameTh": "ปลากรรไกรหิน",
+    "source": "ตกปลาในถ้ำหิน (Forgotten Ruins)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🪨🐟",
+    "buffs": [
+      {
+        "type": "mining_damage",
+        "label": "Mining Damage",
+        "labelTh": "พลังขุดแร่",
+        "value": 36,
+        "unit": "",
+        "durationSec": 300
+      },
+      {
+        "type": "armor",
+        "label": "Armor",
+        "labelTh": "เกราะป้องกัน",
+        "value": 14,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "dagger_fin",
+    "name": "Dagger Fin",
+    "nameTh": "ปลาครีบมีดสั้น",
+    "source": "ตกปลาในป่าอาซีโอส (Azeos' Wilderness)",
+    "isGoldenOrLegendary": false,
+    "category": "ATK",
+    "icon": "🗡️🐟",
+    "buffs": [
+      {
+        "type": "crit_chance",
+        "label": "Critical Hit Chance",
+        "labelTh": "โอกาสคริติคอล",
+        "value": 11,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "mold_shark",
+    "name": "Mold Shark",
+    "nameTh": "ฉลามรา",
+    "source": "ตกปลาในน้ำเชื้อรา (Mold Dungeon)",
+    "isGoldenOrLegendary": false,
+    "category": "ATK",
+    "icon": "🦈",
+    "buffs": [
+      {
+        "type": "melee_damage",
+        "label": "Melee Damage",
+        "labelTh": "ดาเมจโจมตีประชิด",
+        "value": 24,
+        "unit": "%",
+        "durationSec": 300
+      },
+      {
+        "type": "crit_damage",
+        "label": "Critical Hit Damage",
+        "labelTh": "ความแรงคริติคอล",
+        "value": 25,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "green_blister_head",
+    "name": "Green Blister Head",
+    "nameTh": "ปลาหัวตุ่มเขียว",
+    "source": "ตกปลาในน้ำกรด (Larva / Acid Water)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🧪🐟",
+    "buffs": [
+      {
+        "type": "immune_acid",
+        "label": "Immune to Acid",
+        "labelTh": "ป้องกันกรดกัดกร่อน",
+        "value": 100,
+        "unit": "%",
+        "durationSec": 180
+      }
+    ]
+  },
+  {
+    "id": "azure_feather_fish",
+    "name": "Azure Feather Fish",
+    "nameTh": "ปลาขนนกสีคราม",
+    "source": "ตกปลาในทะเลสาบแสง (Sunken Sea)",
+    "isGoldenOrLegendary": false,
+    "category": "OTHER",
+    "icon": "🪶🐟",
+    "buffs": [
+      {
+        "type": "immune_burn",
+        "label": "Immune to Burning",
+        "labelTh": "ป้องกันสถานะไฟไหม้",
+        "value": 100,
+        "unit": "%",
+        "durationSec": 180
+      },
+      {
+        "type": "dodge",
+        "label": "Dodge Chance",
+        "labelTh": "โอกาสหลบหลีก",
+        "value": 8,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "pink_coral_pike",
+    "name": "Pink Coral Pike",
+    "nameTh": "ปลาไพค์ปะการังชมพู",
+    "source": "ตกปลาในทะเลจม (The Sunken Sea)",
+    "isGoldenOrLegendary": false,
+    "category": "MAG",
+    "icon": "🪸🐟",
+    "buffs": [
+      {
+        "type": "magic_damage",
+        "label": "Magic Damage",
+        "labelTh": "ดาเมจเวทมนตร์",
+        "value": 19,
+        "unit": "%",
+        "durationSec": 300
+      },
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "labelTh": "เกราะเวท (Magic Barrier)",
+        "value": 24,
+        "unit": "",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "starlight_nautilus",
+    "name": "Starlight Nautilus",
+    "nameTh": "หอยงวงช้างแสงดาว",
+    "source": "ตกปลาในพื้นที่แสง (Shimmering Frontier - หายาก)",
+    "isGoldenOrLegendary": true,
+    "category": "MAG",
+    "icon": "🌟🐚",
+    "buffs": [
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "labelTh": "เกราะเวท (Magic Barrier)",
+        "value": 58,
+        "unit": "",
+        "durationSec": 300
+      },
+      {
+        "type": "magic_damage",
+        "label": "Magic Damage",
+        "labelTh": "ดาเมจเวทมนตร์",
+        "value": 28,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  },
+  {
+    "id": "elder_dragonfish",
+    "name": "Elder Dragonfish",
+    "nameTh": "ปลามังกรบรรพกาล",
+    "source": "ตกปลาในบ่อลาวา (Molten Quarry - หายาก)",
+    "isGoldenOrLegendary": true,
+    "category": "ATK",
+    "icon": "🐉🐟",
+    "buffs": [
+      {
+        "type": "crit_damage",
+        "label": "Critical Hit Damage",
+        "labelTh": "ความแรงคริติคอล",
+        "value": 40,
+        "unit": "%",
+        "durationSec": 300
+      },
+      {
+        "type": "attack_speed",
+        "label": "Attack Speed",
+        "labelTh": "ความเร็วโจมตี",
+        "value": 16,
+        "unit": "%",
+        "durationSec": 300
+      }
+    ]
+  }
+]
