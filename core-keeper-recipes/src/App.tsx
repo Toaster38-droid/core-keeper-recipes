@@ -17,7 +17,7 @@ import { RecipeCombiner } from './components/RecipeCombiner';
 import { IngredientCard } from './components/IngredientCard';
 import { PresetBuilds } from './components/PresetBuilds';
 
-const INGREDIENTS = ingredientsData as Ingredient[];
+const INGREDIENTS = ingredientsData as unknown as Ingredient[];
 
 type CategoryFilter = 'ALL' | IngredientCategory;
 
@@ -158,11 +158,10 @@ export function App() {
             <button
               type="button"
               onClick={() => setActiveTab('database')}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-                activeTab === 'database'
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${activeTab === 'database'
                   ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40'
                   : 'text-stone-400 hover:text-stone-200'
-              }`}
+                }`}
             >
               <BookOpen className="h-3.5 w-3.5" />
               วัตถุดิบ ({INGREDIENTS.length})
@@ -170,11 +169,10 @@ export function App() {
             <button
               type="button"
               onClick={() => setActiveTab('presets')}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-                activeTab === 'presets'
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${activeTab === 'presets'
                   ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40'
                   : 'text-stone-400 hover:text-stone-200'
-              }`}
+                }`}
             >
               <Compass className="h-3.5 w-3.5" />
               สูตรแนะนำตามสาย ({PRESET_BUILDS.length})
@@ -241,22 +239,20 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => setCategoryFilter('ALL')}
-                  className={`rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${
-                    categoryFilter === 'ALL'
+                  className={`rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${categoryFilter === 'ALL'
                       ? 'border-amber-500/60 bg-amber-500/20 text-amber-200'
                       : 'border-stone-800 bg-stone-900 text-stone-400 hover:border-stone-700 hover:text-stone-200'
-                  }`}
+                    }`}
                 >
                   ทั้งหมด
                 </button>
                 <button
                   type="button"
                   onClick={() => setCategoryFilter('ATK')}
-                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${
-                    categoryFilter === 'ATK'
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${categoryFilter === 'ATK'
                       ? 'border-rose-500/60 bg-rose-500/20 text-rose-200'
                       : 'border-stone-800 bg-stone-900 text-stone-400 hover:border-stone-700 hover:text-stone-200'
-                  }`}
+                    }`}
                 >
                   <Swords className="h-3.5 w-3.5" />
                   ATK (กายภาพ/ดาเมจ)
@@ -264,11 +260,10 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => setCategoryFilter('MAG')}
-                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${
-                    categoryFilter === 'MAG'
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${categoryFilter === 'MAG'
                       ? 'border-violet-500/60 bg-violet-500/20 text-violet-200'
                       : 'border-stone-800 bg-stone-900 text-stone-400 hover:border-stone-700 hover:text-stone-200'
-                  }`}
+                    }`}
                 >
                   <Wand2 className="h-3.5 w-3.5" />
                   MAG (เวทมนตร์)
@@ -276,11 +271,10 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => setCategoryFilter('OTHER')}
-                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${
-                    categoryFilter === 'OTHER'
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition ${categoryFilter === 'OTHER'
                       ? 'border-emerald-500/60 bg-emerald-500/20 text-emerald-200'
                       : 'border-stone-800 bg-stone-900 text-stone-400 hover:border-stone-700 hover:text-stone-200'
-                  }`}
+                    }`}
                 >
                   <Pickaxe className="h-3.5 w-3.5" />
                   อื่นๆ (HP/ป้องกัน/ขุด/ความเร็ว/กันสถานะ)
@@ -297,11 +291,10 @@ export function App() {
                       key={chip.id}
                       type="button"
                       onClick={() => toggleBuffChip(chip.id)}
-                      className={`rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
-                        active
+                      className={`rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${active
                           ? 'border-amber-400/70 bg-amber-500/20 text-amber-200'
                           : 'border-stone-800 bg-stone-950/70 text-stone-400 hover:border-stone-700 hover:text-stone-200'
-                      }`}
+                        }`}
                     >
                       {chip.label}
                     </button>
@@ -311,11 +304,10 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => setOnlyGolden((prev) => !prev)}
-                  className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition ${
-                    onlyGolden
+                  className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition ${onlyGolden
                       ? 'border-amber-400 bg-amber-500/25 text-amber-200'
                       : 'border-stone-800 bg-stone-950/70 text-stone-400 hover:border-amber-500/40 hover:text-amber-300'
-                  }`}
+                    }`}
                 >
                   <Sparkles className="h-3 w-3" />
                   Golden / Legendary

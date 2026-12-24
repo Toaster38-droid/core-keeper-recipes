@@ -27,7 +27,7 @@ export interface Ingredient {
   isGoldenOrLegendary: boolean;
   category: IngredientCategory;
   /** Emoji or short icon tag for visual clarity in dark RPG UI */
-  icon: string;
+  icon?: string;
   buffs: Buff[];
 }
 
