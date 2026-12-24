@@ -1,93 +1,202 @@
 [
   {
-    "id": "heart_berry",
-    "name": "Heart Berry",
-    "nameTh": "ฮาร์ตเบอร์รี",
-    "source": "ปลูกในดิน / ทุ่งดิน (Dirt Biome)",
+    "id": "mushroom",
+    "name": "Mushroom",
+    "nameTh": "เห็ดธรรมดา",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🍓",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "max_health",
-        "label": "Max Health",
-        "labelTh": "เลือดสูงสุด",
-        "value": 34,
+        "type": "food",
+        "label": "Food",
+        "value": 19,
         "unit": "",
-        "durationSec": 300
+        "duration": null
       },
       {
-        "type": "health_regen",
-        "label": "Health Regen",
-        "labelTh": "ฟื้นฟูเลือด/วิ",
-        "value": 1.8,
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4.2,
         "unit": "/s",
-        "durationSec": 60
+        "duration": "20 sec"
+      }
+    ]
+  },
+  {
+    "id": "giant_mushroom",
+    "name": "Giant Mushroom",
+    "nameTh": "เห็ดยักษ์",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 31,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp_perm",
+        "label": "Max HP (ถาวร)",
+        "value": 25,
+        "unit": "",
+        "duration": null,
+        "isPermanent": true
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 24,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "moorshroom",
+    "name": "Moorshroom",
+    "nameTh": "เห็ดมัวร์",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 6.6,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "glow",
+        "label": "Glow",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "glowing_mushroom",
+    "name": "Glowing Mushroom",
+    "nameTh": "เห็ดเรืองแสง",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "purple_glow",
+        "label": "Purple Glow",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "explosion_dmg",
+        "label": "Explosion DMG",
+        "value": 34,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "heart_berry",
+    "name": "Heart Berry",
+    "nameTh": "ฮาร์ทเบอร์รี",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 25,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.8,
+        "unit": "/s",
+        "duration": "20 sec"
       }
     ]
   },
   {
     "id": "golden_heart_berry",
     "name": "Golden Heart Berry",
-    "nameTh": "ฮาร์ตเบอร์รีทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "nameTh": "ฮาร์ทเบอร์รีทองคำ",
+    "source": "crop",
     "isGoldenOrLegendary": true,
-    "category": "OTHER",
-    "icon": "✨🍓",
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "max_health",
-        "label": "Max Health",
-        "labelTh": "เลือดสูงสุด",
-        "value": 52,
+        "type": "food",
+        "label": "Food",
+        "value": 18,
         "unit": "",
-        "durationSec": 300
+        "duration": null
       },
       {
-        "type": "health_regen",
-        "label": "Health Regen",
-        "labelTh": "ฟื้นฟูเลือด/วิ",
-        "value": 3.0,
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 50,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4.4,
         "unit": "/s",
-        "durationSec": 60
-      }
-    ]
-  },
-  {
-    "id": "bomb_pepper",
-    "name": "Bomb Pepper",
-    "nameTh": "พริกระเบิด",
-    "source": "ปลูกในดิน / ทุ่งดิน (Dirt Biome)",
-    "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🌶️",
-    "buffs": [
+        "duration": "20 sec"
+      },
       {
-        "type": "move_speed",
-        "label": "Movement Speed",
-        "labelTh": "ความเร็วเคลื่อนที่",
-        "value": 17.5,
+        "type": "melee_dmg",
+        "label": "Melee DMG",
+        "value": 17.1,
         "unit": "%",
-        "durationSec": 60
-      }
-    ]
-  },
-  {
-    "id": "golden_bomb_pepper",
-    "name": "Golden Bomb Pepper",
-    "nameTh": "พริกระเบิดทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
-    "isGoldenOrLegendary": true,
-    "category": "OTHER",
-    "icon": "✨🌶️",
-    "buffs": [
-      {
-        "type": "move_speed",
-        "label": "Movement Speed",
-        "labelTh": "ความเร็วเคลื่อนที่",
-        "value": 26,
-        "unit": "%",
-        "durationSec": 60
+        "duration": "10 min"
       }
     ]
   },
@@ -95,18 +204,134 @@
     "id": "glow_tulip",
     "name": "Glow Tulip",
     "nameTh": "ทิวลิปเรืองแสง",
-    "source": "ปลูกในดิน / ทุ่งดิน (Dirt Biome)",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🌷",
+    "category": [
+      "MAG",
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "glow",
-        "label": "Glow",
-        "labelTh": "แสงสว่างรอบตัว",
+        "type": "blue_glow",
+        "label": "Blue Glow",
         "value": 5,
         "unit": "",
-        "durationSec": 300
+        "duration": "10 min"
+      },
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 2,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "mana_regen",
+        "label": "Mana/sec",
+        "value": 1.4,
+        "unit": "/s",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "golden_glow_tulip",
+    "name": "Golden Glow Tulip",
+    "nameTh": "ทิวลิปเรืองแสงทองคำ",
+    "source": "crop",
+    "isGoldenOrLegendary": true,
+    "category": [
+      "MAG",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "blue_glow",
+        "label": "Blue Glow",
+        "value": 6,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 2,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "mana_regen",
+        "label": "Mana/sec",
+        "value": 2.3,
+        "unit": "/s",
+        "duration": "10 min"
+      },
+      {
+        "type": "max_mana",
+        "label": "Max Mana",
+        "value": 25,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "bomb_pepper",
+    "name": "Bomb Pepper",
+    "nameTh": "พริกระเบิด",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 10,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "move_speed",
+        "label": "Move Speed",
+        "value": 21,
+        "unit": "%",
+        "duration": "1 min"
+      }
+    ]
+  },
+  {
+    "id": "golden_bomb_pepper",
+    "name": "Golden Bomb Pepper",
+    "nameTh": "พริกระเบิดทองคำ",
+    "source": "crop",
+    "isGoldenOrLegendary": true,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 11,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "move_speed",
+        "label": "Move Speed",
+        "value": 26.9,
+        "unit": "%",
+        "duration": "1 min"
+      },
+      {
+        "type": "melee_atk_speed",
+        "label": "Melee Speed",
+        "value": 8.9,
+        "unit": "%",
+        "duration": "10 min"
       }
     ]
   },
@@ -114,18 +339,25 @@
     "id": "carrock",
     "name": "Carrock",
     "nameTh": "แคร์ร็อก",
-    "source": "ปลูกในหิน / ถ้ำหิน (Stone Biome)",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🥕",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 15,
+        "unit": "",
+        "duration": null
+      },
       {
         "type": "armor",
         "label": "Armor",
-        "labelTh": "เกราะป้องกัน",
-        "value": 22,
+        "value": 23,
         "unit": "",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
@@ -133,99 +365,239 @@
     "id": "golden_carrock",
     "name": "Golden Carrock",
     "nameTh": "แคร์ร็อกทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "source": "crop",
     "isGoldenOrLegendary": true,
-    "category": "OTHER",
-    "icon": "✨🥕",
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
     "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 13,
+        "unit": "",
+        "duration": null
+      },
       {
         "type": "armor",
         "label": "Armor",
-        "labelTh": "เกราะป้องกัน",
-        "value": 34,
+        "value": 26,
         "unit": "",
-        "durationSec": 300
+        "duration": "10 min"
+      },
+      {
+        "type": "knockback_chance",
+        "label": "Knockback Chance",
+        "value": 18,
+        "unit": "%",
+        "duration": "2 min"
       }
     ]
   },
   {
     "id": "puffungi",
     "name": "Puffungi",
-    "nameTh": "เห็ดพัฟฟันไจ",
-    "source": "ปลูกในดิน / ทุ่งดินเหนียว (Clay Caves)",
+    "nameTh": "เห็ดพัฟฟันจิ",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🍄",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "immune_poison",
-        "label": "Immune to Poison",
-        "labelTh": "ป้องกันสถานะพิษ",
-        "value": 100,
-        "unit": "%",
-        "durationSec": 180
+        "type": "food",
+        "label": "Food",
+        "value": 10,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "armor",
-        "label": "Armor",
-        "labelTh": "เกราะป้องกัน",
-        "value": 12,
+        "type": "boss_dmg_reduction",
+        "label": "Boss DMG Reduced",
+        "value": 6,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      }
+    ]
+  },
+  {
+    "id": "golden_puffungi",
+    "name": "Golden Puffungi",
+    "nameTh": "เห็ดพัฟฟันจิทองคำ",
+    "source": "crop",
+    "isGoldenOrLegendary": true,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 10,
         "unit": "",
-        "durationSec": 300
+        "duration": null
+      },
+      {
+        "type": "boss_dmg_reduction",
+        "label": "Boss DMG Reduced",
+        "value": 9,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 7.9,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "boss_dmg",
+        "label": "Boss DMG",
+        "value": 14,
+        "unit": "%",
+        "duration": "1 min"
+      }
+    ]
+  },
+  {
+    "id": "bloat_oat",
+    "name": "Bloat Oat",
+    "nameTh": "ข้าวโอ๊ตพอง",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 43,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 9.1,
+        "unit": "/s",
+        "duration": "20 sec"
+      }
+    ]
+  },
+  {
+    "id": "golden_bloat_oat",
+    "name": "Golden Bloat Oat",
+    "nameTh": "ข้าวโอ๊ตพองทองคำ",
+    "source": "crop",
+    "isGoldenOrLegendary": true,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 42,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 12.1,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "less_food_drain",
+        "label": "Less Food Drained",
+        "value": 10,
+        "unit": "%",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "pewpaya",
     "name": "Pewpaya",
-    "nameTh": "พิวพายา",
-    "source": "ปลูกในป่าอาซีโอส (Azeos' Wilderness)",
+    "nameTh": "พิวปายา",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "ATK",
-    "icon": "🍈",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "range_damage",
-        "label": "Range Damage",
-        "labelTh": "ดาเมจระยะไกล",
-        "value": 18,
-        "unit": "%",
-        "durationSec": 300
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "crit_chance",
-        "label": "Critical Hit Chance",
-        "labelTh": "โอกาสคริติคอล",
-        "value": 6,
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 6.3,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "range_dmg",
+        "label": "Range DMG",
+        "value": 22.4,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "golden_pewpaya",
     "name": "Golden Pewpaya",
-    "nameTh": "พิวพายาทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "nameTh": "พิวปายาทองคำ",
+    "source": "crop",
     "isGoldenOrLegendary": true,
-    "category": "ATK",
-    "icon": "✨🍈",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "range_damage",
-        "label": "Range Damage",
-        "labelTh": "ดาเมจระยะไกล",
-        "value": 28,
-        "unit": "%",
-        "durationSec": 300
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "crit_chance",
-        "label": "Critical Hit Chance",
-        "labelTh": "โอกาสคริติคอล",
-        "value": 10,
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 8.2,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "range_dmg",
+        "label": "Range DMG",
+        "value": 28.2,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
+      },
+      {
+        "type": "range_atk_speed",
+        "label": "Range Speed",
+        "value": 8.4,
+        "unit": "%",
+        "duration": "10 min"
       }
     ]
   },
@@ -233,18 +605,32 @@
     "id": "pinegrapple",
     "name": "Pinegrapple",
     "nameTh": "ไพน์แกรปเปิล",
-    "source": "ปลูกในป่าอาซีโอส (Azeos' Wilderness)",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "ATK",
-    "icon": "🍍",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "melee_damage",
-        "label": "Melee Damage",
-        "labelTh": "ดาเมจโจมตีประชิด",
+        "type": "food",
+        "label": "Food",
         "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.4,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "melee_dmg",
+        "label": "Melee DMG",
+        "value": 22.4,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
@@ -252,212 +638,568 @@
     "id": "golden_pinegrapple",
     "name": "Golden Pinegrapple",
     "nameTh": "ไพน์แกรปเปิลทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "source": "crop",
     "isGoldenOrLegendary": true,
-    "category": "ATK",
-    "icon": "✨🍍",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "melee_damage",
-        "label": "Melee Damage",
-        "labelTh": "ดาเมจโจมตีประชิด",
-        "value": 30,
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 9,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "melee_dmg",
+        "label": "Melee DMG",
+        "value": 28.2,
         "unit": "%",
-        "durationSec": 300
-      }
-    ]
-  },
-  {
-    "id": "grumpkin",
-    "name": "Grumpkin",
-    "nameTh": "กรัมป์คิน",
-    "source": "ปลูกในทะเลทราย (Desert of Beginnings)",
-    "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🎃",
-    "buffs": [
+        "duration": "10 min"
+      },
       {
-        "type": "mining_damage",
-        "label": "Mining Damage",
-        "labelTh": "พลังขุดแร่",
-        "value": 45,
-        "unit": "",
-        "durationSec": 300
-      }
-    ]
-  },
-  {
-    "id": "golden_grumpkin",
-    "name": "Golden Grumpkin",
-    "nameTh": "กรัมป์คินทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
-    "isGoldenOrLegendary": true,
-    "category": "OTHER",
-    "icon": "✨🎃",
-    "buffs": [
-      {
-        "type": "mining_damage",
-        "label": "Mining Damage",
-        "labelTh": "พลังขุดแร่",
-        "value": 68,
-        "unit": "",
-        "durationSec": 300
+        "type": "melee_atk_speed",
+        "label": "Melee Speed",
+        "value": 8.4,
+        "unit": "%",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "sunrice",
     "name": "Sunrice",
-    "nameTh": "ข้าวซันไรซ์",
-    "source": "ปลูกในพื้นที่แสง (Shimmering Frontier)",
+    "nameTh": "ข้าวอาทิตย์",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "MAG",
-    "icon": "🌾",
+    "category": [
+      "MAG",
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "magic_damage",
-        "label": "Magic Damage",
-        "labelTh": "ดาเมจเวทมนตร์",
-        "value": 22,
+        "type": "food",
+        "label": "Food",
+        "value": 13,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "glow",
+        "label": "Glow",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "magic_dmg",
+        "label": "Magic DMG",
+        "value": 30,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "golden_sunrice",
     "name": "Golden Sunrice",
-    "nameTh": "ข้าวซันไรซ์ทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "nameTh": "ข้าวอาทิตย์ทองคำ",
+    "source": "crop",
     "isGoldenOrLegendary": true,
-    "category": "MAG",
-    "icon": "✨🌾",
+    "category": [
+      "MAG",
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "magic_damage",
-        "label": "Magic Damage",
-        "labelTh": "ดาเมจเวทมนตร์",
-        "value": 34,
+        "type": "food",
+        "label": "Food",
+        "value": 13,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "glow",
+        "label": "Glow",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "magic_dmg",
+        "label": "Magic DMG",
+        "value": 43.3,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
+      },
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "value": 91,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "lunacorn",
     "name": "Lunacorn",
-    "nameTh": "ข้าวโพดลูนาคอร์น",
-    "source": "ปลูกในพื้นที่แสง (Shimmering Frontier)",
+    "nameTh": "ข้าวโพดจันทรา",
+    "source": "crop",
     "isGoldenOrLegendary": false,
-    "category": "MAG",
-    "icon": "🌽",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "magic_barrier",
-        "label": "Magic Barrier",
-        "labelTh": "เกราะเวท (Magic Barrier)",
-        "value": 36,
+        "type": "food",
+        "label": "Food",
+        "value": 13,
         "unit": "",
-        "durationSec": 300
+        "duration": null
       },
       {
-        "type": "magic_damage",
-        "label": "Magic Damage",
-        "labelTh": "ดาเมจเวทมนตร์",
-        "value": 12,
+        "type": "blue_glow",
+        "label": "Blue Glow",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "minion_dmg",
+        "label": "Minion DMG",
+        "value": 30,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "golden_lunacorn",
     "name": "Golden Lunacorn",
-    "nameTh": "ลูนาคอร์นทองคำ",
-    "source": "ปลูกแบบสุ่มติดทอง (สกิล Gardening)",
+    "nameTh": "ข้าวโพดจันทราทองคำ",
+    "source": "crop",
     "isGoldenOrLegendary": true,
-    "category": "MAG",
-    "icon": "✨🌽",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "magic_barrier",
-        "label": "Magic Barrier",
-        "labelTh": "เกราะเวท (Magic Barrier)",
-        "value": 54,
+        "type": "food",
+        "label": "Food",
+        "value": 14,
         "unit": "",
-        "durationSec": 300
+        "duration": null
       },
       {
-        "type": "magic_damage",
-        "label": "Magic Damage",
-        "labelTh": "ดาเมจเวทมนตร์",
-        "value": 18,
+        "type": "blue_glow",
+        "label": "Blue Glow",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "minion_dmg",
+        "label": "Minion DMG",
+        "value": 39.5,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
+      },
+      {
+        "type": "minion_atk_speed",
+        "label": "Minion Speed",
+        "value": 55.2,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "grumpkin",
+    "name": "Grumpkin",
+    "nameTh": "ฟักทองกรัมพ์กิน",
+    "source": "crop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4.3,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "mining_dmg",
+        "label": "Mining DMG",
+        "value": 45,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "golden_grumpkin",
+    "name": "Golden Grumpkin",
+    "nameTh": "ฟักทองกรัมพ์กินทองคำ",
+    "source": "crop",
+    "isGoldenOrLegendary": true,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 18,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 6.2,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "mining_dmg",
+        "label": "Mining DMG",
+        "value": 71,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "mining_speed",
+        "label": "Mining Speed",
+        "value": 7.2,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "orex_truffle",
+    "name": "Orex Truffle",
+    "nameTh": "เห็ดทรัฟเฟิลโอเร็กซ์",
+    "source": "forage",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 15,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "mining_speed",
+        "label": "Mining Speed",
+        "value": 12,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "mining_dmg_pct",
+        "label": "Mining DMG %",
+        "value": 7,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "dodo_egg",
+    "name": "Dodo Egg",
+    "nameTh": "ไข่โดโด",
+    "source": "animal",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 30,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4.3,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "healing_received",
+        "label": "Healing Regen Bonus",
+        "value": 25,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "marbled_meat",
+    "name": "Marbled Meat",
+    "nameTh": "เนื้อลายหินอ่อน",
+    "source": "animal",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 27,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.6,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "all_dmg",
+        "label": "All DMG",
+        "value": 13.3,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "meadow_milk",
+    "name": "Meadow Milk",
+    "nameTh": "นมทุ่งหญ้า",
+    "source": "animal",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 32,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "armor_pct",
+        "label": "Armor %",
+        "value": 22.9,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2,
+        "unit": "/s",
+        "duration": "20 sec"
       }
     ]
   },
   {
     "id": "larva_meat",
     "name": "Larva Meat",
-    "nameTh": "เนื้อหนอนลาวา",
-    "source": "ดรอปจากหนอน Larva ใน Clay Caves",
+    "nameTh": "เนื้อตัวอ่อน",
+    "source": "drop",
     "isGoldenOrLegendary": false,
-    "category": "ATK",
-    "icon": "🥩",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "melee_damage",
-        "label": "Melee Damage",
-        "labelTh": "ดาเมจโจมตีประชิด",
-        "value": 14,
-        "unit": "%",
-        "durationSec": 300
+        "type": "food",
+        "label": "Food",
+        "value": 22,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "attack_speed",
-        "label": "Attack Speed",
-        "labelTh": "ความเร็วโจมตี",
-        "value": 8,
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.8,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "crit_chance",
+        "label": "Crit Chance",
+        "value": 6,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "shiny_larva_meat",
     "name": "Shiny Larva Meat",
-    "nameTh": "เนื้อหนอนเรืองแสง",
-    "source": "ดรอปจาก Big Larva / กล่องใน Hive",
+    "nameTh": "เนื้อตัวอ่อนแวววาว",
+    "source": "drop",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "💎🥩",
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "perm_max_health",
-        "label": "Permanent Max Health",
-        "labelTh": "เลือดสูงสุดถาวร",
+        "type": "food",
+        "label": "Food",
         "value": 25,
         "unit": "",
-        "isPermanent": true
+        "duration": null
+      },
+      {
+        "type": "crit_chance",
+        "label": "Crit Chance",
+        "value": 13,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "hp_on_melee_hit",
+        "label": "HP on Melee Hit",
+        "value": 4,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "amber_larva",
     "name": "Amber Larva",
-    "nameTh": "หนอนอำพันในตำนาน",
-    "source": "ขุดจากก้อนอำพันยักษ์ (Forgotten Ruins / Hive)",
-    "isGoldenOrLegendary": true,
-    "category": "OTHER",
-    "icon": "🌟🐛",
+    "nameTh": "ตัวอ่อนอำพัน",
+    "source": "drop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "perm_max_health",
-        "label": "Permanent Max Health",
-        "labelTh": "เลือดสูงสุดถาวร",
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp_perm",
+        "label": "Max HP (ถาวร)",
         "value": 50,
         "unit": "",
+        "duration": null,
+        "isPermanent": true
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 52,
+        "unit": "",
+        "duration": "5 min"
+      }
+    ]
+  },
+  {
+    "id": "atlantean_worm_heart",
+    "name": "Atlantean Worm Heart",
+    "nameTh": "หัวใจหนอนแอตแลนติส",
+    "source": "boss_drop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 27,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen_allies",
+        "label": "HP/sec (รวมเพื่อน)",
+        "value": 20,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "max_hp_perm",
+        "label": "Max HP (ถาวร)",
+        "value": 100,
+        "unit": "",
+        "duration": null,
+        "isPermanent": true
+      }
+    ]
+  },
+  {
+    "id": "oblidra_s_heart",
+    "name": "Oblidra's Heart",
+    "nameTh": "หัวใจโอบลิดรา",
+    "source": "boss_drop",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 29,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "purple_glow",
+        "label": "Purple Glow",
+        "value": 6,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "all_dmg_allies",
+        "label": "DMG (รวมเพื่อน)",
+        "value": 21.8,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "max_hp_perm",
+        "label": "Max HP (ถาวร)",
+        "value": 70,
+        "unit": "",
+        "duration": null,
         "isPermanent": true
       }
     ]
@@ -466,18 +1208,32 @@
     "id": "orange_cave_guppy",
     "name": "Orange Cave Guppy",
     "nameTh": "ปลาหางนกยูงถ้ำส้ม",
-    "source": "ตกปลาในแหล่งน้ำปกติ (Dirt / Clay)",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "ATK",
-    "icon": "🐠",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "attack_speed",
-        "label": "Melee Attack Speed",
-        "labelTh": "ความเร็วโจมตีประชิด",
-        "value": 12,
-        "unit": "%",
-        "durationSec": 300
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.1,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "mining_dmg",
+        "label": "Mining DMG",
+        "value": 8,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
@@ -485,45 +1241,98 @@
     "id": "blue_cave_guppy",
     "name": "Blue Cave Guppy",
     "nameTh": "ปลาหางนกยูงถ้ำฟ้า",
-    "source": "ตกปลาในแหล่งน้ำปกติ (Dirt / Stone)",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🐟",
+    "category": [
+      "MAG"
+    ],
     "buffs": [
       {
-        "type": "move_speed",
-        "label": "Movement Speed",
-        "labelTh": "ความเร็วเคลื่อนที่",
-        "value": 14,
-        "unit": "%",
-        "durationSec": 120
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.2,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "value": 16,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "rock_jaw",
     "name": "Rock Jaw",
-    "nameTh": "ปลากรรไกรหิน",
-    "source": "ตกปลาในถ้ำหิน (Forgotten Ruins)",
+    "nameTh": "ปลาขากรรไกรหิน",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🪨🐟",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "mining_damage",
-        "label": "Mining Damage",
-        "labelTh": "พลังขุดแร่",
-        "value": 36,
+        "type": "food",
+        "label": "Food",
+        "value": 22,
         "unit": "",
-        "durationSec": 300
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "melee_dmg",
+        "label": "Melee DMG",
+        "value": 15.9,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "gem_crab",
+    "name": "Gem Crab",
+    "nameTh": "ปูอัญมณี",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3.1,
+        "unit": "/s",
+        "duration": "20 sec"
       },
       {
         "type": "armor",
         "label": "Armor",
-        "labelTh": "เกราะป้องกัน",
         "value": 14,
         "unit": "",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
@@ -531,172 +1340,1362 @@
     "id": "dagger_fin",
     "name": "Dagger Fin",
     "nameTh": "ปลาครีบมีดสั้น",
-    "source": "ตกปลาในป่าอาซีโอส (Azeos' Wilderness)",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "ATK",
-    "icon": "🗡️🐟",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "crit_chance",
-        "label": "Critical Hit Chance",
-        "labelTh": "โอกาสคริติคอล",
-        "value": 11,
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3.9,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "minion_dmg",
+        "label": "Minion DMG",
+        "value": 23.3,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
       }
     ]
   },
   {
-    "id": "mold_shark",
-    "name": "Mold Shark",
-    "nameTh": "ฉลามรา",
-    "source": "ตกปลาในน้ำเชื้อรา (Mold Dungeon)",
+    "id": "pink_palace_fish",
+    "name": "Pink Palace Fish",
+    "nameTh": "ปลาพระราชวังชมพู",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "ATK",
-    "icon": "🦈",
+    "category": [
+      "ATK"
+    ],
     "buffs": [
       {
-        "type": "melee_damage",
-        "label": "Melee Damage",
-        "labelTh": "ดาเมจโจมตีประชิด",
-        "value": 24,
-        "unit": "%",
-        "durationSec": 300
+        "type": "food",
+        "label": "Food",
+        "value": 22,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "crit_damage",
-        "label": "Critical Hit Damage",
-        "labelTh": "ความแรงคริติคอล",
-        "value": 25,
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3.9,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "melee_atk_speed",
+        "label": "Melee Speed",
+        "value": 9.2,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "teal_palace_fish",
+    "name": "Teal Palace Fish",
+    "nameTh": "ปลาพระราชวังฟ้าน้ำทะเล",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "range_atk_speed",
+        "label": "Range Speed",
+        "value": 10.4,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "crown_squid",
+    "name": "Crown Squid",
+    "nameTh": "หมึกมงกุฎ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "knockback_chance",
+        "label": "Knockback Chance",
+        "value": 19,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "yellow_blister_head",
+    "name": "Yellow Blister Head",
+    "nameTh": "ปลาหัวพุพองเหลือง",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.6,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "immune_slime",
+        "label": "Immune: Slime Slow",
+        "value": 1,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "green_blister_head",
     "name": "Green Blister Head",
-    "nameTh": "ปลาหัวตุ่มเขียว",
-    "source": "ตกปลาในน้ำกรด (Larva / Acid Water)",
+    "nameTh": "ปลาหัวพุพองเขียว",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🧪🐟",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 2.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
         "type": "immune_acid",
-        "label": "Immune to Acid",
-        "labelTh": "ป้องกันกรดกัดกร่อน",
-        "value": 100,
+        "label": "Immune: Acid",
+        "value": 1,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "devil_worm",
+    "name": "Devil Worm",
+    "nameTh": "หนอนปีศาจ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "range_dmg",
+        "label": "Range DMG",
+        "value": 22.8,
         "unit": "%",
-        "durationSec": 180
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "vampire_eel",
+    "name": "Vampire Eel",
+    "nameTh": "ปลาไหลแวมไพร์",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "hp_on_melee_hit",
+        "label": "HP on Melee Hit",
+        "value": 3,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "mold_shark",
+    "name": "Mold Shark",
+    "nameTh": "ปลาฉลามเชื้อรา",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4.8,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "melee_dmg",
+        "label": "Melee DMG",
+        "value": 38.6,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "rot_fish",
+    "name": "Rot Fish",
+    "nameTh": "ปลาเน่า",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "immune_mold",
+        "label": "Immune: Mold",
+        "value": 1,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "black_steel_urchin",
+    "name": "Black Steel Urchin",
+    "nameTh": "เม่นเหล็กดำ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3.6,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "armor",
+        "label": "Armor",
+        "value": 22,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "thorns",
+        "label": "Thorns DMG",
+        "value": 15,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "azure_feather_fish",
     "name": "Azure Feather Fish",
-    "nameTh": "ปลาขนนกสีคราม",
-    "source": "ตกปลาในทะเลสาบแสง (Sunken Sea)",
+    "nameTh": "ปลาขนนกฟ้าคราม",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "OTHER",
-    "icon": "🪶🐟",
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "immune_burn",
-        "label": "Immune to Burning",
-        "labelTh": "ป้องกันสถานะไฟไหม้",
-        "value": 100,
-        "unit": "%",
-        "durationSec": 180
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "dodge",
-        "label": "Dodge Chance",
-        "labelTh": "โอกาสหลบหลีก",
-        "value": 8,
-        "unit": "%",
-        "durationSec": 300
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 8.1,
+        "unit": "/s",
+        "duration": "20 sec"
       }
     ]
   },
   {
-    "id": "pink_coral_pike",
-    "name": "Pink Coral Pike",
-    "nameTh": "ปลาไพค์ปะการังชมพู",
-    "source": "ตกปลาในทะเลจม (The Sunken Sea)",
+    "id": "emerald_feather_fish",
+    "name": "Emerald Feather Fish",
+    "nameTh": "ปลาขนนกมรกต",
+    "source": "fish",
     "isGoldenOrLegendary": false,
-    "category": "MAG",
-    "icon": "🪸🐟",
+    "category": [
+      "MAG"
+    ],
     "buffs": [
       {
-        "type": "magic_damage",
-        "label": "Magic Damage",
-        "labelTh": "ดาเมจเวทมนตร์",
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 3,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "max_mana",
+        "label": "Max Mana",
+        "value": 29,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "magic_dmg",
+        "label": "Magic DMG",
+        "value": 21,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "spirit_veil",
+    "name": "Spirit Veil",
+    "nameTh": "ปลาผ้าคลุมวิญญาณ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
         "value": 19,
-        "unit": "%",
-        "durationSec": 300
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "magic_barrier",
-        "label": "Magic Barrier",
-        "labelTh": "เกราะเวท (Magic Barrier)",
-        "value": 24,
-        "unit": "",
-        "durationSec": 300
+        "type": "move_speed",
+        "label": "Move Speed",
+        "value": 36.2,
+        "unit": "%",
+        "duration": "2 min"
       }
     ]
   },
   {
-    "id": "starlight_nautilus",
-    "name": "Starlight Nautilus",
-    "nameTh": "หอยงวงช้างแสงดาว",
-    "source": "ตกปลาในพื้นที่แสง (Shimmering Frontier - หายาก)",
-    "isGoldenOrLegendary": true,
-    "category": "MAG",
-    "icon": "🌟🐚",
+    "id": "astral_jelly",
+    "name": "Astral Jelly",
+    "nameTh": "แมงกะพรุนดารา",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
     "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.2,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "fishing",
+        "label": "Fishing",
+        "value": 63,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "bottom_tracer",
+    "name": "Bottom Tracer",
+    "nameTh": "ปลาก้นบึ้ง",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "MAG"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.8,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "mana_regen",
+        "label": "Mana/sec",
+        "value": 2.8,
+        "unit": "/s",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "silver_dart",
+    "name": "Silver Dart",
+    "nameTh": "ปลาลูกดอกเงิน",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "crit_dmg",
+        "label": "Crit DMG",
+        "value": 31,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "golden_dart",
+    "name": "Golden Dart",
+    "nameTh": "ปลาลูกดอกทอง",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 22,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.7,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "dodge_chance",
+        "label": "Dodge Chance",
+        "value": 11,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "pink_coralotl",
+    "name": "Pink Coralotl",
+    "nameTh": "คอราลอตล์ชมพู",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "MAG"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 22,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 4.7,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "max_mana",
+        "label": "Max Mana",
+        "value": 50,
+        "unit": "",
+        "duration": "10 min"
+      },
       {
         "type": "magic_barrier",
         "label": "Magic Barrier",
-        "labelTh": "เกราะเวท (Magic Barrier)",
-        "value": 58,
+        "value": 65,
         "unit": "",
-        "durationSec": 300
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "white_coralotl",
+    "name": "White Coralotl",
+    "nameTh": "คอราลอตล์ขาว",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "magic_damage",
-        "label": "Magic Damage",
-        "labelTh": "ดาเมจเวทมนตร์",
-        "value": 28,
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.8,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "mining_speed",
+        "label": "Mining Speed",
+        "value": 14.8,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "solid_spikeback",
+    "name": "Solid Spikeback",
+    "nameTh": "สไปก์แบ็กทมิฬ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "armor",
+        "label": "Armor",
+        "value": 38,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "thorns",
+        "label": "Thorns DMG",
+        "value": 50,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "sandy_spikeback",
+    "name": "Sandy Spikeback",
+    "nameTh": "สไปก์แบ็กทราย",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 78,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "mining_dmg",
+        "label": "Mining DMG",
+        "value": 206,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "gray_dune_tail",
+    "name": "Gray Dune Tail",
+    "nameTh": "หางทรายเทา",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 6.7,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "melee_atk_speed",
+        "label": "Melee Speed",
+        "value": 13.9,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "brown_dune_tail",
+    "name": "Brown Dune Tail",
+    "nameTh": "หางทรายน้ำตาล",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 8.1,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "range_atk_speed",
+        "label": "Range Speed",
+        "value": 13.9,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "tornis_kingfish",
+    "name": "Tornis Kingfish",
+    "nameTh": "ปลาคิงฟิชทอร์นิส",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 7.8,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "all_dmg",
+        "label": "All DMG",
+        "value": 50.4,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "dark_lava_eater",
+    "name": "Dark Lava Eater",
+    "nameTh": "ปลากินลาวาดำ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 7.8,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "hp_on_melee_hit",
+        "label": "HP on Melee Hit",
+        "value": 7,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "bright_lava_eater",
+    "name": "Bright Lava Eater",
+    "nameTh": "ปลากินลาวาสว่าง",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 7.1,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "healing_received",
+        "label": "Healing Regen Bonus",
+        "value": 21,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "verdant_dragonfish",
+    "name": "Verdant Dragonfish",
+    "nameTh": "ปลามังกรมรกต",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "crit_dmg",
+        "label": "Crit DMG",
+        "value": 41,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "immune_burning",
+        "label": "Immune: Burning",
+        "value": 1,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   },
   {
     "id": "elder_dragonfish",
     "name": "Elder Dragonfish",
-    "nameTh": "ปลามังกรบรรพกาล",
-    "source": "ตกปลาในบ่อลาวา (Molten Quarry - หายาก)",
-    "isGoldenOrLegendary": true,
-    "category": "ATK",
-    "icon": "🐉🐟",
+    "nameTh": "ปลามังกรโบราณ",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
     "buffs": [
       {
-        "type": "crit_damage",
-        "label": "Critical Hit Damage",
-        "labelTh": "ความแรงคริติคอล",
-        "value": 40,
-        "unit": "%",
-        "durationSec": 300
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
       },
       {
-        "type": "attack_speed",
-        "label": "Attack Speed",
-        "labelTh": "ความเร็วโจมตี",
-        "value": 16,
+        "type": "crit_chance",
+        "label": "Crit Chance",
+        "value": 14,
         "unit": "%",
-        "durationSec": 300
+        "duration": "10 min"
+      },
+      {
+        "type": "immune_burning",
+        "label": "Immune: Burning",
+        "value": 1,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "starlight_nautilus",
+    "name": "Starlight Nautilus",
+    "nameTh": "หอยนอติลุสแสงดาว",
+    "source": "fish",
+    "isGoldenOrLegendary": true,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 17.7,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "crit_chance",
+        "label": "Crit Chance",
+        "value": 7,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "melee_range_speed",
+        "label": "Melee & Range Speed",
+        "value": 8.5,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "max_hp_perm",
+        "label": "Max HP (ถาวร)",
+        "value": 100,
+        "unit": "",
+        "duration": null,
+        "isPermanent": true
+      }
+    ]
+  },
+  {
+    "id": "beryll_angle_fish",
+    "name": "Beryll Angle Fish",
+    "nameTh": "ปลาแองเกิลเบริล",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 136,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "glistening_deepstalker",
+    "name": "Glistening Deepstalker",
+    "nameTh": "นักล่าห้วงลึกแวววาว",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "dodge_chance",
+        "label": "Dodge Chance",
+        "value": 13,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "move_speed",
+        "label": "Move Speed",
+        "value": 27.2,
+        "unit": "%",
+        "duration": "1 min"
+      }
+    ]
+  },
+  {
+    "id": "cosmic_form",
+    "name": "Cosmic Form",
+    "nameTh": "ร่างคอสมิก",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 18,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "pet_dmg",
+        "label": "Pet DMG",
+        "value": 30.9,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "jasper_angle_fish",
+    "name": "Jasper Angle Fish",
+    "nameTh": "ปลาแองเกิลแจสเปอร์",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 96,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "armor",
+        "label": "Armor",
+        "value": 45,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "splendid_deepstalker",
+    "name": "Splendid Deepstalker",
+    "nameTh": "นักล่าห้วงลึกสง่างาม",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "ATK",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "dodge_chance",
+        "label": "Dodge Chance",
+        "value": 10,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "move_speed",
+        "label": "Move Speed",
+        "value": 21.2,
+        "unit": "%",
+        "duration": "1 min"
+      },
+      {
+        "type": "melee_range_speed",
+        "label": "Melee & Range Speed",
+        "value": 11.3,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "terra_trilobite",
+    "name": "Terra Trilobite",
+    "nameTh": "ไตรโลไบต์ปฐพี",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "max_hp",
+        "label": "Max HP",
+        "value": 103,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "mining_dmg",
+        "label": "Mining DMG",
+        "value": 344,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "litho_trilobite",
+    "name": "Litho Trilobite",
+    "nameTh": "ไตรโลไบต์ศิลา",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "MAG"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 22,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 5.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "max_mana",
+        "label": "Max Mana",
+        "value": 69,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "magic_barrier",
+        "label": "Magic Barrier",
+        "value": 79,
+        "unit": "",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "greenhorn_pico",
+    "name": "Greenhorn Pico",
+    "nameTh": "ปิโกเขาเขียว",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 21,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 6.6,
+        "unit": "/s",
+        "duration": "40 sec"
+      },
+      {
+        "type": "minion_atk_speed",
+        "label": "Minion Speed",
+        "value": 36.8,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "minion_crit_chance",
+        "label": "Minion Crit",
+        "value": 12,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "pinkhorn_pico",
+    "name": "Pinkhorn Pico",
+    "nameTh": "ปิโกเขาชมพู",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 20,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 9.5,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "minion_dmg",
+        "label": "Minion DMG",
+        "value": 52.1,
+        "unit": "%",
+        "duration": "10 min"
+      }
+    ]
+  },
+  {
+    "id": "riftian_lampfish",
+    "name": "Riftian Lampfish",
+    "nameTh": "ปลาโคมไฟริฟเทียน",
+    "source": "fish",
+    "isGoldenOrLegendary": false,
+    "category": [
+      "MAG",
+      "อื่นๆ"
+    ],
+    "buffs": [
+      {
+        "type": "food",
+        "label": "Food",
+        "value": 19,
+        "unit": "",
+        "duration": null
+      },
+      {
+        "type": "hp_regen",
+        "label": "HP/sec",
+        "value": 7.2,
+        "unit": "/s",
+        "duration": "20 sec"
+      },
+      {
+        "type": "max_mana",
+        "label": "Max Mana",
+        "value": 58,
+        "unit": "",
+        "duration": "10 min"
+      },
+      {
+        "type": "magic_dmg",
+        "label": "Magic DMG",
+        "value": 27.6,
+        "unit": "%",
+        "duration": "10 min"
+      },
+      {
+        "type": "blue_glow",
+        "label": "Blue Glow",
+        "value": 5,
+        "unit": "",
+        "duration": "10 min"
       }
     ]
   }
